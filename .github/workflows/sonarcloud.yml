@@ -35,7 +35,7 @@ jobs:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
         with:
           args: >
-            -Dsonar.projectKey=alejandro-estupinian77_hola-mundo
+            -Dsonar.projectKey=alejandro-estupinian77_Lab05_IngeSoft
             -Dsonar.organization=alejandro-estupinian77
             -Dsonar.sources=.
             -Dsonar.inclusions=**/*.java
